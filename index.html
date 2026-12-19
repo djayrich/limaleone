@@ -65,7 +65,7 @@
     html { scroll-behavior: smooth; background: #0079FE; overflow-x: clip; }
     body { position: relative; margin: 0; overflow-x: clip; background: #0079FE; color: var(--paper); font-family: var(--sans); font-size: 15px; -webkit-font-smoothing: antialiased; }
     body::before { content: ""; position: fixed; z-index: 0; top: 0; bottom: 0; left: 50%; width: min(100vw, 1920px); background: transparent; transform: translateX(-50%); pointer-events: none; }
-    .site-doodle-wall { position: absolute; z-index: 1; inset: 0 auto 0 50%; width: 100%; background-color: transparent; background-image: url("assets/chalk-doodle-canvas.png"); background-position: center top; background-repeat: repeat; background-size: 100% auto; opacity: .14; mix-blend-mode: screen; transform: translateX(-50%); pointer-events: none; }
+    .site-doodle-wall { position: absolute; z-index: 1; inset: 0 auto 0 50%; width: 100%; background-color: transparent; background-image: url("assets/chalk-doodle-canvas.webp"); background-position: center top; background-repeat: repeat; background-size: 100% auto; opacity: .14; mix-blend-mode: screen; transform: translateX(-50%); pointer-events: none; }
     h1, h2, h3, h4, h5, h6 { font-family: var(--display); font-weight: 400; }
     a { color: inherit; text-decoration: none; }
     button { font: inherit; }
@@ -78,7 +78,7 @@
     .wordmark { display: inline-flex; align-items: center; gap: 12px; font-size: 11px; font-weight: 700; letter-spacing: .17em; text-transform: uppercase; }
     .wordmark img { width: 21px; height: 31px; object-fit: contain; }
     .scroll-sticker { position: fixed; z-index: 20; top: 0; left: 0; display: grid; place-items: center; box-sizing: border-box; opacity: 0; visibility: hidden; pointer-events: none; transform-origin: top left; transition: left .72s cubic-bezier(.4,0,.2,1), top .72s cubic-bezier(.4,0,.2,1), width .72s cubic-bezier(.4,0,.2,1), height .72s cubic-bezier(.4,0,.2,1), opacity .24s ease; }
-    .scroll-sticker::before { content: ""; position: fixed; z-index: -1; top: 40px; left: calc(var(--site-gutter) + 22px); width: 120px; height: 120px; background: url("assets/scroll-sticker-blue-worn.png") center / contain no-repeat; opacity: 0; transform: scale(.72); transform-origin: center; transition: opacity .68s ease, transform .72s cubic-bezier(.4,0,.2,1); pointer-events: none; }
+    .scroll-sticker::before { content: ""; position: fixed; z-index: -1; top: 40px; left: calc(var(--site-gutter) + 22px); width: 120px; height: 120px; background: url("assets/scroll-sticker-blue-worn.webp") center / contain no-repeat; opacity: 0; transform: scale(.72); transform-origin: center; transition: opacity .68s ease, transform .72s cubic-bezier(.4,0,.2,1); pointer-events: none; }
     .scroll-sticker img { position: relative; z-index: 1; display: block; width: 100%; height: 100%; max-width: none; max-height: none; object-fit: contain; object-position: center; transition: width .72s cubic-bezier(.4,0,.2,1), height .72s cubic-bezier(.4,0,.2,1); }
     .scroll-sticker.is-visible img { width: 52%; height: 78%; }
     .scroll-sticker.is-visible::before { opacity: 1; transform: scale(1); }
@@ -100,7 +100,7 @@
     .hero-photo-alt { animation-name: hero-photo-frame-2; }
     .hero-photo-frame-3 { animation-name: hero-photo-frame-3; }
     .hero-photo-frame-4 { animation-name: hero-photo-frame-4; }
-    .hero-photo-tape { position: absolute; z-index: 3; top: -17px; display: block; width: clamp(68px, 6vw, 104px); height: 28px; background: url("assets/real-masking-tape.png") center / 100% 100% no-repeat; }
+    .hero-photo-tape { position: absolute; z-index: 3; top: -17px; display: block; width: clamp(68px, 6vw, 104px); height: 28px; background: url("assets/real-masking-tape.webp") center / 100% 100% no-repeat; }
     .hero-photo-tape-left { left: 8%; transform: rotate(-8deg); }
     .hero-photo-tape-right { right: 8%; transform: rotate(7deg); }
     @keyframes hero-photo-frame-1 { 0%, 23%, 100% { opacity: 1; } 25%, 97% { opacity: 0; } }
@@ -129,7 +129,7 @@
     .hero-scroll { position: absolute; right: 36px; bottom: 67px; display: flex; align-items: center; gap: 13px; color: rgba(232,228,218,.8); font-size: 9px; letter-spacing: .16em; text-transform: uppercase; writing-mode: vertical-rl; }
     .hero-scroll::after { content: ""; width: 1px; height: 44px; background: rgba(232,228,218,.6); }
 
-    .about { position: relative; z-index: 2; isolation: isolate; width: 100vw; min-height: 0; margin-left: calc(50% - 50vw); padding: clamp(44px, 5vw, 68px) 0 0; background: #dfc395 url("assets/about-crumpled-paper.png") center / cover no-repeat; }
+    .about { position: relative; z-index: 2; isolation: isolate; width: 100vw; min-height: 0; margin-left: calc(50% - 50vw); padding: clamp(44px, 5vw, 68px) 0 0; background: #dfc395 url("assets/about-crumpled-paper.webp") center / cover no-repeat; }
     .about-grid { width: var(--page); margin-inline: auto; display: flex; flex-direction: column; align-items: stretch; gap: clamp(28px, 4vw, 48px); }
     .photo-stack { position: relative; z-index: 2; display: flex; align-items: center; justify-content: center; gap: 0; width: calc(100vw + 120px); margin-left: calc(50% - 50vw - 60px); }
     .stack-print { position: relative; flex: 0 0 auto; width: 100%; aspect-ratio: 1.5; margin: 0; padding: clamp(7px, 1vw, 14px); background: var(--paper); box-shadow: 0 18px 38px rgba(4,18,32,.32); }
@@ -148,7 +148,7 @@
     .clip-right { top: -28px; left: 17%; transform: rotate(-11deg); }
     .group-photo { --frame-inset: clamp(8px, 1.2vw, 17px); display: block; position: relative; z-index: 2; flex: 0 0 auto; width: 100%; margin: 0; aspect-ratio: 1.5; padding: var(--frame-inset); background: var(--paper); box-shadow: 0 24px 60px rgba(4,18,32,.34); transform: rotate(-2.5deg); }
     .group-photo > img:first-child { position: absolute; inset: var(--frame-inset); width: calc(100% - clamp(16px, 2.4vw, 34px)); height: calc(100% - clamp(16px, 2.4vw, 34px)); object-fit: cover; object-position: center; background: var(--paper); filter: saturate(1.02) contrast(1.02); }
-    .stack-print::before, .group-photo::before, .group-photo::after { content: ""; position: absolute; z-index: 4; width: clamp(72px, 7vw, 118px); height: clamp(28px, 2.8vw, 44px); background: url("assets/real-masking-tape.png") center / 100% 100% no-repeat; pointer-events: none; }
+    .stack-print::before, .group-photo::before, .group-photo::after { content: ""; position: absolute; z-index: 4; width: clamp(72px, 7vw, 118px); height: clamp(28px, 2.8vw, 44px); background: url("assets/real-masking-tape.webp") center / 100% 100% no-repeat; pointer-events: none; }
     .stack-print-top::before { top: -22px; left: 12%; transform: rotate(-12deg); }
     .stack-print-bottom::before { right: 13%; bottom: -19px; transform: rotate(13deg); }
     .stack-print-extra::before { left: 13%; bottom: -19px; transform: rotate(-13deg); }
@@ -180,11 +180,11 @@
     .member-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; min-height: 65vh; }
     .member-card { position: relative; display: flex; flex-direction: column; justify-content: flex-end; min-width: 0; min-height: 65vh; outline: none; padding: 0; background: var(--member-tone); }
     .member-image { position: absolute; inset: 0; overflow: visible; margin: 0; background: transparent; clip-path: inset(-100vh 0 0); }
-    .member-image::before { content: ""; position: absolute; z-index: 0; inset: 0; clip-path: inset(0); background: url("assets/band-session-landscape.png") no-repeat; background-size: 200% 200%; background-position: var(--landscape); filter: grayscale(1) sepia(.38) hue-rotate(178deg) saturate(1.2) brightness(.9); transition: filter .4s ease, background-size .8s cubic-bezier(.22,.61,.36,1); }
+    .member-image::before { content: ""; position: absolute; z-index: 0; inset: 0; clip-path: inset(0); background: url("assets/band-session-landscape.webp") no-repeat; background-size: 200% 200%; background-position: var(--landscape); filter: grayscale(1) sepia(.38) hue-rotate(178deg) saturate(1.2) brightness(.9); transition: filter .4s ease, background-size .8s cubic-bezier(.22,.61,.36,1); }
     .member-card:hover .member-image::before, .member-card:focus-visible .member-image::before, .member-card.is-active .member-image::before { filter: grayscale(0) sepia(0) hue-rotate(0) saturate(1) brightness(1); background-size: 207% 207%; }
     .member-image .portrait-main, .member-image .portrait-pose { position: absolute; inset: 0; clip-path: inset(-100% 0 0); transform-origin: center bottom; background-repeat: no-repeat; transition: opacity .28s ease, filter .35s ease, transform .42s cubic-bezier(.22,.61,.36,1); }
-    .member-image .portrait-main { z-index: 2; background-image: var(--portrait-image, url("assets/band-member-cutouts.png")); background-size: var(--portrait-size, 400% auto); background-position: var(--portrait-position, var(--focus)); filter: grayscale(1) sepia(.38) hue-rotate(178deg) saturate(1.2) brightness(.82); transform: translateY(var(--portrait-rest-y, 0px)) scale(var(--portrait-rest-scale, 1)); opacity: 1; }
-    .member-image .portrait-pose { z-index: 3; display: block; background-image: url("assets/band-member-poses.png"); background-size: 400% auto; background-position: var(--focus); filter: grayscale(0) brightness(1) saturate(1.1); transform: translateY(0) rotate(0) scale(1); opacity: 0; }
+    .member-image .portrait-main { z-index: 2; background-image: var(--portrait-image, url("assets/band-member-cutouts.webp")); background-size: var(--portrait-size, 400% auto); background-position: var(--portrait-position, var(--focus)); filter: grayscale(1) sepia(.38) hue-rotate(178deg) saturate(1.2) brightness(.82); transform: translateY(var(--portrait-rest-y, 0px)) scale(var(--portrait-rest-scale, 1)); opacity: 1; }
+    .member-image .portrait-pose { z-index: 3; display: block; background-image: url("assets/band-member-poses.webp"); background-size: 400% auto; background-position: var(--focus); filter: grayscale(0) brightness(1) saturate(1.1); transform: translateY(0) rotate(0) scale(1); opacity: 0; }
     .member-card:hover .member-image .portrait-main, .member-card:focus-visible .member-image .portrait-main, .member-card.is-active .member-image .portrait-main { filter: grayscale(1) brightness(.82); transform: translateY(var(--portrait-rest-y, 0px)) scale(var(--portrait-rest-scale, 1)); opacity: 0; }
     .member-card:hover .member-image .portrait-pose, .member-card:focus-visible .member-image .portrait-pose, .member-card.is-active .member-image .portrait-pose { opacity: 1; transform: translateY(-50px) rotate(1deg) scale(1.09); }
     @media (min-width: 801px) {
@@ -453,7 +453,7 @@
 <body>
   <div class="site-doodle-wall" aria-hidden="true"></div>
   <video class="site-video-overlay" autoplay muted loop playsinline preload="metadata" aria-hidden="true" tabindex="-1">
-    <source src="assets/12987888-uhd_3840_2160_50fps.mp4" type="video/mp4">
+    <source src="assets/video_web_ultralight.mp4" type="video/mp4">
   </video>
   <a class="scroll-sticker" href="#top" aria-label="Voltar ao início"><img src="assets/Union.png" alt=""></a>
   <main id="top">
@@ -462,20 +462,20 @@
       <div class="hero-photo" role="img" aria-label="Fotografia dos quatro elementos de Lima Leone">
         <!-- Quatro fotogramas com o mesmo enquadramento e um músico diferente a olhar para cima. -->
         <picture class="hero-photo-frame-1">
-          <source media="(max-width: 800px)" srcset="assets/header-head-1-mobile-tall.jpg">
-          <img src="assets/header-head-1.png" alt="">
+          <source media="(max-width: 800px)" srcset="assets/header-head-1-mobile-tall.webp">
+          <img src="assets/header-head-1.webp" alt="">
         </picture>
         <picture class="hero-photo-alt">
-          <source media="(max-width: 800px)" srcset="assets/header-head-2-mobile-tall.jpg">
-          <img src="assets/header-head-2.png" alt="">
+          <source media="(max-width: 800px)" srcset="assets/header-head-2-mobile-tall.webp">
+          <img src="assets/header-head-2.webp" alt="">
         </picture>
         <picture class="hero-photo-frame-3">
-          <source media="(max-width: 800px)" srcset="assets/header-head-3-mobile-tall.jpg">
-          <img src="assets/header-head-3.png" alt="">
+          <source media="(max-width: 800px)" srcset="assets/header-head-3-mobile-tall.webp">
+          <img src="assets/header-head-3.webp" alt="">
         </picture>
         <picture class="hero-photo-frame-4">
-          <source media="(max-width: 800px)" srcset="assets/header-head-4-mobile-tall.jpg">
-          <img src="assets/header-head-4.png" alt="">
+          <source media="(max-width: 800px)" srcset="assets/header-head-4-mobile-tall.webp">
+          <img src="assets/header-head-4.webp" alt="">
         </picture>
         <span class="hero-photo-tape hero-photo-tape-left" aria-hidden="true"></span>
         <span class="hero-photo-tape hero-photo-tape-right" aria-hidden="true"></span>
@@ -503,12 +503,12 @@
           <p>Após a afirmação com o EP de estreia <em>“Curta-Metragem”</em>, o grupo apresenta-se agora numa nova fase e prepara o lançamento de novas canções que aprofundam esta identidade urgente e sem filtros.</p>
         </div>
         <div class="photo-stack" aria-label="Fotografias da banda numa viagem de carro">
-          <figure class="stack-print stack-print-top"><img src="assets/about-car-arrival.png" alt="A banda a entrar no carro numa estrada rural" loading="lazy"><img class="paper-clip clip-left" src="assets/real-paper-clip.png" alt="" aria-hidden="true"></figure>
+          <figure class="stack-print stack-print-top"><img src="assets/about-car-arrival.webp" alt="A banda a entrar no carro numa estrada rural" loading="lazy"><img class="paper-clip clip-left" src="assets/real-paper-clip.webp" alt="" aria-hidden="true"></figure>
           <figure class="group-photo">
-            <img src="assets/about-bmw.png" alt="Os quatro elementos de Lima Leone juntos num carro" loading="lazy">
+            <img src="assets/about-bmw.webp" alt="Os quatro elementos de Lima Leone juntos num carro" loading="lazy">
           </figure>
-          <figure class="stack-print stack-print-bottom"><img src="assets/about-car-unloading.png" alt="A banda a descarregar instrumentos do carro" loading="lazy"><img class="paper-clip clip-right" src="assets/real-paper-clip.png" alt="" aria-hidden="true"></figure>
-          <figure class="stack-print stack-print-extra"><img src="assets/about-car-loading-amp.png" alt="Os quatro músicos a carregar equipamento no carro durante uma viagem" loading="lazy"></figure>
+          <figure class="stack-print stack-print-bottom"><img src="assets/about-car-unloading.webp" alt="A banda a descarregar instrumentos do carro" loading="lazy"><img class="paper-clip clip-right" src="assets/real-paper-clip.webp" alt="" aria-hidden="true"></figure>
+          <figure class="stack-print stack-print-extra"><img src="assets/about-car-loading-amp.webp" alt="Os quatro músicos a carregar equipamento no carro durante uma viagem" loading="lazy"></figure>
         </div>
       </div>
     </section>
@@ -524,7 +524,7 @@
             </div>
             <div class="member-info"><h3 class="member-name">Eduardo</h3><span class="member-role">Voz · Guitarra</span><p class="member-bio">A voz das histórias e o homem do “última vez” — antes de tocar mais uma.</p></div>
           </article>
-          <article class="member-card" tabindex="0" style="--focus: 100% 50%; --landscape: 0 100%; --member-tone: #0079FE; --name-color: #9BA77C; --portrait-image: url(assets/fu-idle.png); --portrait-size: auto 100%; --portrait-position: center center; --portrait-rest-y: clamp(35px, 4vw, 70px); --portrait-rest-scale: 1.04; --pose: 100% 100%;">
+          <article class="member-card" tabindex="0" style="--focus: 100% 50%; --landscape: 0 100%; --member-tone: #0079FE; --name-color: #9BA77C; --portrait-image: url(assets/fu-idle.webp); --portrait-size: auto 100%; --portrait-position: center center; --portrait-rest-y: clamp(35px, 4vw, 70px); --portrait-rest-scale: 1.04; --pose: 100% 100%;">
             <div class="member-image">
               <div class="portrait-main" role="img" aria-label="Retrato de Fuu, guitarra"></div>
               <div class="portrait-pose" aria-hidden="true"></div>
@@ -562,13 +562,13 @@
     <section class="media page-width" id="som" aria-label="Som e Imagem">
       <nav class="media-stickers" aria-label="Links para Lima Leone">
         <a class="media-sticker media-sticker-invite" href="mailto:limaleoneband@gmail.com?subject=Queremos%20que%20venham%20Tocar%20ao%20Vivo%21" aria-label="Convida-nos para tocar">
-          <img class="media-sticker-paper" src="assets/sticker-booking-integrated.png" alt="" aria-hidden="true" loading="lazy">
+          <img class="media-sticker-paper" src="assets/sticker-booking-integrated.webp" alt="" aria-hidden="true" loading="lazy">
         </a>
         <a class="media-sticker media-sticker-spotify" href="https://open.spotify.com/artist/5Cgg4N7DsJFUPyM6L7IgYr?si=DMfGItC0TnOWwBxywVyTrA" target="_blank" rel="noopener noreferrer" aria-label="Ouve Lima Leone no Spotify">
-          <img class="media-sticker-paper" src="assets/sticker-spotify-integrated.png" alt="" aria-hidden="true" loading="lazy">
+          <img class="media-sticker-paper" src="assets/sticker-spotify-integrated.webp" alt="" aria-hidden="true" loading="lazy">
         </a>
         <a class="media-sticker media-sticker-youtube" href="https://www.youtube.com/channel/UCleylWMGC3V3az5q3X4y9vA" target="_blank" rel="noopener noreferrer" aria-label="Vê Lima Leone TV no YouTube">
-          <img class="media-sticker-paper" src="assets/sticker-youtube-integrated.png" alt="" aria-hidden="true" loading="lazy">
+          <img class="media-sticker-paper" src="assets/sticker-youtube-integrated.webp" alt="" aria-hidden="true" loading="lazy">
         </a>
         <small class="media-copyright">©2027 LimaLeone. Todos os Direitos Reservados.</small>
       </nav>
@@ -576,15 +576,15 @@
         <article class="media-card media-image-card" aria-label="Vídeo de Lima Leone">
           <div class="media-tv-frame" aria-label="Televisão retro a mostrar Fora de Serviço ep.1">
             <span class="media-tv-status" aria-live="polite">A sintonizar…</span>
-            <img class="media-tv-shell" src="assets/media-tv-90s.png" alt="" aria-hidden="true" loading="lazy">
+            <img class="media-tv-shell" src="assets/media-tv-90s.webp" alt="" aria-hidden="true" loading="lazy">
           </div>
         </article>
       </div>
     </section>
   </main>
 
-  <div class="building-corner-sticker building-corner-sticker-left" aria-hidden="true"><img src="assets/footer-building-cutout.png" alt=""></div>
-  <div class="building-corner-sticker building-corner-sticker-right" aria-hidden="true"><img src="assets/footer-building-cutout.png" alt=""></div>
+  <div class="building-corner-sticker building-corner-sticker-left" aria-hidden="true"><img src="assets/footer-building-cutout.webp" alt=""></div>
+  <div class="building-corner-sticker building-corner-sticker-right" aria-hidden="true"><img src="assets/footer-building-cutout.webp" alt=""></div>
 
   <script>
     const buildingCornerStickers = document.querySelectorAll(".building-corner-sticker");
